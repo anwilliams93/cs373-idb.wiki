@@ -1,6 +1,6 @@
 # Fun Runs 2K15 Technical Wiki
 
-## Design
+## Technical Design
 
 ### RESTful API Overview
 
@@ -65,3 +65,5 @@ Unfortunately, this creates a problem regarding the default behavior at each sta
 ### Database Representation Through Pillars
 
 For this first phase we wanted to formulate an idea of what the database for our next phase will look like. This is why our flask model shows the objects that will be used to populate our database. We made four classes that represent each of the pillars: “Fun Runs”, “Themes”, “Challenges”, and “Locations”. Each of these pillars have attributes that correspond to the information we need in our webpage. We then created relationships between the pillars. There is a one-to-many relationship between Location and Fun Runs since every Fun Run has one Location and a Location can have several Run Runs. The next relationship we created was between Fun Runs and Themes, since every Theme can have many Races, and a Race can have multiple Themes; we created a many-to-many relationship and to do this we needed to create a table that has a one-to-many relationship between the two pillars. We also needed many-to-many relationships between Fun Runs and Challenges as well as Challenges and Themes. For this, we also added a table for each of the many-to-many relationships.
+
+![A UML diagram of our "pillars" of data](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/UML.png)
