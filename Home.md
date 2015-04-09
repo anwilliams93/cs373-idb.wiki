@@ -2,6 +2,8 @@
 
 ## Introduction
 
+Our team thus far has enjoyed creating the web app and working together to make a functional website with an organized user interface. The topic itself is interesting and has an enormous amount of related media, making this project inherently entertaining. The most frustrating parts of this project have been mainly configuration and dependency issues - not the implementation itself. Therefore, having a VM to work on with a working state has been a good method to avoid a scenario where TA’s have to set up environments just to look through and execute any files we provide. Our team’s Read Me for the GitHub better describes the files we have in our repository and how to run the web app, if interested (we will keep our web app running, however). The freedom to choose what tools we want to use has been a great way to explore web-app development, while this project itself has pushed us to implement, tinker, and create to the best of our ability.
+
 ### The Objective
 
 Races and running are not for everyone. The pain can be too overwhelming, the sun can be too harsh, and the intensity can just be too much. Those who are serious about their running train to attend marathons and walk away from the race with a sense of accomplishment. However, those who do not want to partake in miles of fatigue, have not trained, or do not find pure running of any interest are at a loss - how can they enjoy the benefits of exercise when it does not naturally please them?
