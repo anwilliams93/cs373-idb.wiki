@@ -6,7 +6,11 @@
 
 The user interface is a core part of the end experience with our website.  The final objective is to elevate the user’s interest in exercising and getting involved in these fun runs as a creative form of exercise.  With an end goal in mind, our team researched many bootstrap themes in the effort of finding a clean, user-friendly design. Many do not spend as much energy on usability as they should - users have been known to become easily frustrated and abandon webpages in a heartbeat. Added features do not necessarily mean added value - if the new features clutter the screen or are invasive to the user, it will take away from the final website. We also tried to avoid the very “bootstrap-like bootstraps” (one page scrollers that have random animations as users scroll down for content) that have been popular, despite their lack of functionality. Unless done correctly (see: http://www.apple.com/macbook/ ), this overused theme loses its users in the endless scrolling, lack of navigation, and inability to display information larger than the window. It is not ideal for our uses.
 
+![An example of bootstrap done well.](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/AppleDesign.png)
+
 Ultimately, we chose the theme Piccolo, as its ability to handle large amounts of data in a single page was appealing. Our implementation using the Piccolo bootstrap theme allows the user to click photos or titles of runs, themes, or challenges and be redirected to the corresponding page with ease. It is also responsive - certain content does not get shown on smaller devices as it clutters the website with unnecessary information. The navigation also changes to a more mobile-friendly drop down menu. In both the responsive and normal versions, the top nav bar, footer, and added javascript was helpful in making our page easy to use with obvious navigation, javascript that helps users go back to the top, and appealing, simple animations to rotate through content. The nav bar changed into a drop down menu on smaller screen sizes - more friendly for mobile users. The span feature was also a lifesaver as it allows us to resize the content to the viewport without having to implement the sticky configuration ourselves. The spans range from 1 to 12, splitting the main page area into 12 sections and allowing the developer to use an appropriate width by specifying a certain span in a tag.
+
+![Piccolo provides a mobile-friendly design.](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/Mobile.png)
 
 ### Pillars Pages
 
@@ -18,7 +22,9 @@ We decided to serve our pages’ content using AngularJS, a web development fram
 
 A big problem was that Jinja2 and AngularJS both use double curly brackets to fill in the page with their information. Jinja2 would go through the page, find a double curly brace annotation that was meant for Angular, and would error out, thinking the tag was for it. We had to specify AngularJS to instead use double brackets for the correct behavior from both.
 
-Angular was also able to seamlessly loop through the related runs/themes/challenges IDs and fill in the boxes in the web page appropriately.
+Angular was also able to seamlessly iterate over the related runs/themes/challenges IDs and fill in the boxes in the web page appropriately.
+
+![Related pillars links](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/RelatedLinks.png)
 
 ### Embedding Media
 
