@@ -8,6 +8,8 @@ Our team thus far has enjoyed creating the web app and working together to make 
 
 Races and running are not for everyone. The pain can be too overwhelming, the sun can be too harsh, and the intensity can just be too much. Those who are serious about their running train to attend marathons and walk away from the race with a sense of accomplishment. However, those who do not want to partake in miles of fatigue, have not trained, or do not find pure running of any interest are at a loss - how can they enjoy the benefits of exercise when it does not naturally please them?
 
+![](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/FunRunSplash.png)
+
 America has shown an upswing of silly races popping up all over the country called “fun runs.” These fun runs are not your common marathon - they find ways to be quirky, different, and entertaining to the average Jane. These crazy competitions span in their ideas: running in your favorite costume, running then eating as fast as you can, running up the stairs of the Empire State Building, and even running nude. We found these races to be an amazing way for die hard athletes and casuals alike to exercise and enjoy together in ways never experienced before, and therefore, made it the topic of our project.
 
 ### Use Case
