@@ -18,6 +18,7 @@ The root level of the API exists at /api/ and lets users get information about h
         "runs_url": "/runs",  
         "themes_url": "/themes",  
         "challenges_url": "/challenges"  
+        "locations_url" : "/locations"
     }
 
 The keys were chosen as such because they are descriptive and informs the user what they are able to do. These could be improved by adding API, entry-point, or another descriptor, but they are acceptable in their current state for Phase I.
