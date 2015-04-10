@@ -43,7 +43,7 @@ The object level is the smallest level of API. It exists solely so users can see
 
 ###  Improvements to the API
 
-There is room for improvement and extension upon the API than Phase I needed.
+There is room for improvement and extension upon the API than Phase I needed. Here is the link to our <a href="http://docs.funruns2k15.apiary.io/"> Apiary API </a>.
 
 #### Overhaul Runs Data Structure
 
