@@ -65,6 +65,6 @@ For this first phase we wanted to formulate an idea of what the database for our
 
 #### Locations
 
-For the second phase, we implemented the aforementioned database.  We added the locations pillar to our database and API. It is essentially another full pillar and acts similarly to the rest where a user can filter down the locations by a number of criteria. The locations has a one-to-many relationship with runs and allows users to find specific runs in their area and find things to do there. The object contains weather, landmarks, and altitude data to let users find cities they would like to run in and activities they could do while they are visiting.
+For the second phase, we implemented the aforementioned database.  We also added the locations pillar to our database and API. It is essentially another full pillar and acts similarly to the rest where a user can filter down the locations by a number of criteria. The locations has a one-to-many relationship with runs and allows users to find specific runs in their area and find things to do there. The object contains weather, landmarks, and altitude data to let users find cities they would like to run in and activities they could do while they are visiting.
 
 ![A UML diagram of our "pillars" of data](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/UML.png)
