@@ -45,10 +45,6 @@ The object level is the smallest level of API. It exists solely so users can see
 
 There is room for improvement and extension upon the API than Phase I needed.
 
-#### Locations
-
-A useful addition is the locations pillar to our database and API. It would essentially be another full pillar and act similarly to the rest where a user could filter down the locations by a number of criteria. The locations would have a one-to-many relationship with runs and would allow users to find specific runs in their area and find things to do there. The object would contain weather, landmark, and altitude data to let users find cities they would like to run in and activities they could do while they are visiting.
-
 #### Overhaul Runs Data Structure
 
 As it currently stands, almost all of the data stored in the runs objects are very long strings that have little demarcation, and are not stored in a way that is conducive to filtering, searching, or manipulating. The changes would consist of taking the current data and converting them to dictionaries and lists so they can be used quickly and easily by the users. Changes to be made in next phases:
@@ -66,5 +62,9 @@ Unfortunately, this creates a problem regarding the default behavior at each sta
 ### Database Representation Through Pillars
 
 For this first phase we wanted to formulate an idea of what the database for our next phase will look like. This is why our flask model shows the objects that will be used to populate our database. We made four classes that represent each of the pillars: “Fun Runs”, “Themes”, “Challenges”, and “Locations”. Each of these pillars have attributes that correspond to the information we need in our webpage. We then created relationships between the pillars. There is a one-to-many relationship between Location and Fun Runs since every Fun Run has one Location and a Location can have several Run Runs. The next relationship we created was between Fun Runs and Themes, since every Theme can have many Races, and a Race can have multiple Themes; we created a many-to-many relationship and to do this we needed to create a table that has a one-to-many relationship between the two pillars. We also needed many-to-many relationships between Fun Runs and Challenges as well as Challenges and Themes. For this, we also added a table for each of the many-to-many relationships.
+
+#### Locations
+
+For the second phase, we implemented a locations pillar to our database and API. It is essentially another full pillar and acts similarly to the rest where a user can filter down the locations by a number of criteria. The locations has a one-to-many relationship with runs and allows users to find specific runs in their area and find things to do there. The object contains weather, landmarks, and altitude data to let users find cities they would like to run in and activities they could do while they are visiting.
 
 ![A UML diagram of our "pillars" of data](https://github.com/anwilliams93/cs373-idb/blob/master/documentation/wiki_images/UML.png)
