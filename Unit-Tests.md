@@ -6,7 +6,7 @@ Since models.py is not required, we created unit tests to test our API calls to 
 
 We unit tested all of our currently implemented API end-points. This was performed by sending a GET request to each resource and ensuring what we returned is what we sent out by comparing the JSON objects. 
 
-The API end-points we tests are the following:
+The API end-points we test are the following:
 * /api : The root of our API
 * /api/funruns : The resource for grabbing collections of Fun Run objects
 * /api/funruns/{id} : The resource for grabbing a specific Fun Run
@@ -20,3 +20,7 @@ The API end-points we tests are the following:
 * /api/challenges/{id} : The resource for grabbing a specific Challenge object
 * /api/challenges/{id}/funruns : The resource for grabbing Fun Run objects that are related to a particular Challenge
 * /api/challenges/{id}/themes: The resource for grabbing Theme objects that are related to a particular Challenge
+
+## Kicking Off Tests
+
+The current implementation of our unit tests showing on the Technical page of the website involves kicking off a python file that grabs the tests needing to run and capturing its output, writing it to a file. The page, upon loading, not only kicks it off - it also takes the file's newly added contents and pushes it through to the page through flask templates.
