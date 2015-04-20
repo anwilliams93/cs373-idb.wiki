@@ -24,3 +24,5 @@ The API end-points we test are the following:
 ## Kicking Off Tests
 
 The current implementation of our unit tests showing on the Technical page of the website involves kicking off a python file that grabs the tests needing to run and capturing its output, writing it to a file. The page, upon loading, not only kicks it off - it also takes the file's newly added contents and pushes it through to the page through flask templates.
+
+We originally ran into a problem of tests hanging and realized that the test itself was trying to make a GET request when the server was only able to handle one request at a time - and it was hanging on a GET request for the content itself already. Therefore, we introduced more processes and threads to allow multithreading.
