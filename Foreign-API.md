@@ -9,7 +9,7 @@ PTS + 0.4 * FG - 0.7 * FGA - 0.4*(FTA - FT) + 0.7 * ORB + 0.3 * DRB + STL + 0.7 
 
 ## Critique of NBA API
 <li><strong>What did they do well?<strong></li>
-The team working on this API did a very good job of presenting the large amounts of data in an organized fashion. It was relatively easy to retrieve the needed data and encapsulate it as desired for our exercise of this API.
+The team working on this API did a very good job of presenting the large amounts of data in an organized fashion. It was relatively easy to retrieve the needed data and encapsulate it as desired for our renovated exercise of this API.
 <li><strong>What did we learn from their website?</strong></li>
 
 <li><strong>What can they do better?</strong></li>
