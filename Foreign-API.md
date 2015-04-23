@@ -9,9 +9,13 @@ PTS + 0.4 * FG - 0.7 * FGA - 0.4*(FTA - FT) + 0.7 * ORB + 0.3 * DRB + STL + 0.7 
 
 ## Critique of NBA API
 <li>What did they do well?</li>
+The team working on this API did a very good job of presenting the large amounts of data in an organized fashion. It was relatively easy to retrieve the needed data and encapsulate it as desired for our exercise of this API.
 
-What did we learn from their website?
-What can they do better?
-What puzzles us about their website?
+<li>What did we learn from their website?</li>
+
+<li>What can they do better?</li>
+The reason we had to rethink our first approach at how to exercise this API was due to how difficult and time consuming it was to correctly retrieve the players in a team for a specific season. The player objects have an attribute, team_id, but the team objects have no way of indicating which players belong to that team. In order to correctly match a player to a team, we had to first retrieve the list of all players and teams. Then we had iterate first through the players, then trough the teams in a nested loop, and check if the team_id in the player object matched the the team_id in the team object. This could have been avoided if the team object contained a list of all the id's for the players that belong to that team.
+
+<li>What puzzles us about their website?</li>
 
 ## dW_paWned
