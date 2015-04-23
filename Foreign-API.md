@@ -1,10 +1,17 @@
 # Fun Runs 2K15 Technical Wiki
 
-## Foreign API
+## NBA API
 
-For the final phase, we were required to exercise the API of another group in a 'useful' way. The group's API we had to exercise was the NBA's. The NBA group created a database of all the teams and players for the respective seasons of 2012, 2013 and 2014. In their database they have the stats of every player, and team, for every season. These stats include the average points, blocks, assists, field goals, etc. per game. After doing some research, we stumbled upon the individual John Hollinger. He is the Vice President of Basketball Operations for the NBA team, the Memphis Grizzlies. John Hollinger, is also known for developing the player efficiency rating (PER), but due to its complex nature he later developed a simpler extension of it known as the Hollinger game score.
+For the final phase, we were required to exercise the API of another group in a 'useful' way. The group's API we had to exercise was the NBA's. The NBA group created a database of all the teams and players for the respective seasons of 2012, 2013 and 2014. In their database they have the stats of every player, and team, for every season. These stats include the average points, blocks, assists, field goals, etc. per game. After doing some research, we stumbled upon the individual John Hollinger. He is the Vice President of Basketball Operations for the NBA team, the Memphis Grizzlies. John Hollinger, is also known for developing the player efficiency rating (PER), but due to its complex nature he later developed a simpler extension of it known as the Hollinger game score. The Hollinger game score attemps to quantify how impressive a player's performance was in a given game. We decided to exercise the API of the NBA team by calculate the Hollinger game score of every player for every season, and list the top five players of each team for every season, based on their score. However, after fiddling with the NBA API, we realized that accessing players of a specific team was much more complicated than the API illustrated and we decided to instead calculate the Hollinger game score for each team in every season, and list the top 5 teams of each season.
 
 ## Hollinger Game Score
 PTS + 0.4 * FG - 0.7 * FGA - 0.4*(FTA - FT) + 0.7 * ORB + 0.3 * DRB + STL + 0.7 * AST + 0.7 * BLK - 0.4 * PF - TOV
+
+## Critique of NBA API
+<li>What did they do well?</li>
+
+What did we learn from their website?
+What can they do better?
+What puzzles us about their website?
 
 ## dW_paWned
