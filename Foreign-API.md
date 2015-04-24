@@ -18,4 +18,3 @@ The reason we had to rethink our first approach at how to exercise this API was 
 
 <li><strong>What puzzles us about their website?</strong></li>
 From the main page, selecting a season will take you to a page that lists every team that played that season. However, selecting a team will then make you select a season again. The expected behavior is that choosing a team after selecting a season will take us to the team's player list for that season rather than have us select a season again.
-## dW_paWned
