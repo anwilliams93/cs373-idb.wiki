@@ -1,0 +1,15 @@
+# Fun Runs 2K15 Technical Wiki
+
+## Travis-CI
+
+Travis CI is a continuous integration service used to automatically run tests and check for requirements automatically every time there is a pull or push request to a GitHub repo. First thing we did was log into travis-ci.org and singed up with our GitHub credentials allowing travis to have acces to our repos. It is important to note that only authorized administrators are able to set up Travis for a given repo. 
+
+The next step was building a travis.yml file, this is the file that travis will start executing every time a request to the repo is processed. In this file we specified the language we are using (python) and the version of the language. Then we needed a way to specify all the packages that are needed by our project. We created requirements.txt file that has a list of all the packages needed to successfully run our tests and script. travis.yml pip installs all of this packages in the Travis VM. 
+
+Next we run our travisScript.bash that we created. This script specifies everything we want Travis to check for each time a push or pull happens. The first thing we do in this script is to check if all the required files are still where they are suppose to be. This will help us ensure that no files where accidentally deleted or moved to a different location. After checking the files we run our api and models tests and the output with coverage is redirected to a test_output.txt file. After the tests are runned we create the documentation using sphinx and put the created files into the documentation folder. 
+
+Once we have created the documentation we update the commit log to include the most recent commit. Since the Travis CI environment does not keep information between runs, we need to commit the files to the repo. The first issue we encounter with this is that if our script commits to master then it will trigger Travis CI again and generate an infinite loop of commits. To fix the issue we are committing the travis commits to a branch named travis-ci. This is where the files Travis-Ci creates go to after the commit.
+
+The next issue we encountered is  failing commits to the travis branch due to authentication failure. To fix this we needed to generate a secure encrypted token to give Travis push authorization to our repo. On GitHub we went to personal access tokens and generated a new token for Travis to use. This lead to a security issue given that anyone that has access to this token could get access to our repo. After research we found travis had an option to encrypt the key. In order to install the travis command required we needed gem, but to use gem we needed to install ruby. After we installed the required software we ran the command travis encrypt GH_TOKEN="the-token-from-github" --add  this added a secure key to our travis.yml file. Finally we added git config credential.helper "store --file=.git/credentials"
+and echo "https://${GH_TOKEN}:@github.com" > .git/credentials to get the correct authentication and be able to do the push to our branch. Travis now works correctly and notifies us every time a commit makes a build fail. 
+ 
